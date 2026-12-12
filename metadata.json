@@ -1,0 +1,6 @@
+{
+  "name": "StrukCerdas — AI Keuangan & Pemindai Struk Harian",
+  "description": "Asisten keuangan harian berbasis Gemini AI untuk memindai struk belanja secara multimodal, mencatat pengeluaran bahasa sehari-hari, menghitung patungan adil, dan memberi saran hemat personal.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
